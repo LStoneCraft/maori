@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#183c35">
+    <meta
+      name="description"
+      content="Watch, learn, and test your knowledge of Māori culture and history in Aotearoa."
+    >
+    <title>Māori in Aotearoa — A Short Quiz</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23183c35'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='serif' font-size='24' fill='%23f7f5ee'%3EM%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Māori in Aotearoa home">
+        <span class="wordmark-mark" aria-hidden="true">M</span>
+        <span>Learning together <span class="wordmark-dot">·</span> Aotearoa</span>
+      </a>
+      <a class="header-link" href="#quiz">Skip to the quiz <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <main id="top">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A short learning journey</p>
+          <h1 id="page-title">Māori in <span>Aotearoa</span></h1>
+          <p class="intro-lede">
+            Discover the people, language, and living culture of Aotearoa New Zealand.
+            Watch the video, then see what you’ve learned.
+          </p>
+          <a class="primary-link" href="#video">Begin with the video <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="intro-art" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="ridge ridge-back"></div>
+          <div class="ridge ridge-front"></div>
+          <span class="art-caption">He waka eke noa<br><small>We are all in this together</small></span>
+        </div>
+      </section>
+
+      <section class="video-section section-wrap" id="video" aria-labelledby="video-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> First, take a look</p>
+            <h2 id="video-title">A story of people and place</h2>
+          </div>
+          <span class="duration-tag">Watch the short film</span>
+        </div>
+        <div class="video-frame">
+          <video controls preload="metadata" playsinline aria-label="Video: Māori in Aotearoa">
+            <source src="Maori%20in%20Aotearoa_6684.mp4" type="video/mp4">
+            <p>Your browser does not support embedded video. You can still take the quiz below.</p>
+          </video>
+          <div class="video-fallback" id="video-fallback">
+            <span class="play-icon" aria-hidden="true">▶</span>
+            <p><strong>Your video is ready to add</strong><br>
+              Place <code>Maori in Aotearoa_6684.mp4</code> next to this page to play it here.</p>
+          </div>
+        </div>
+        <p class="video-note"><span aria-hidden="true">✳</span> Take your time. You can come back to the video at any point.</p>
+      </section>
+
+      <section class="quiz-section" id="quiz" aria-labelledby="quiz-title">
+        <div class="section-wrap">
+          <div class="quiz-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> Your turn</p>
+              <h2 id="quiz-title">Check your understanding</h2>
+              <p class="quiz-intro">Six questions, one learning journey. Choose your answers, then check your score.</p>
+            </div>
+            <div class="question-count"><strong>06</strong><span>questions</span></div>
+          </div>
+
+          <form id="quiz-form">
+            <fieldset class="question-card" id="question-1">
+              <legend><span class="question-number">01</span><span class="question-type">Multiple choice</span></legend>
+              <h3>Why is the Māori language, Te Reo Māori, important to Māori culture?</h3>
+              <div class="option-list">
+                <label class="choice"><input type="radio" name="q1" value="A"><span class="choice-letter">A</span><span>It is mainly used for international communication.</span></label>
+                <label class="choice"><input type="radio" name="q1" value="B"><span class="choice-letter">B</span><span>It helps preserve Māori cultural identity.</span></label>
+                <label class="choice"><input type="radio" name="q1" value="C"><span class="choice-letter">C</span><span>It replaced English as New Zealand’s only official language.</span></label>
+                <label class="choice"><input type="radio" name="q1" value="D"><span class="choice-letter">D</span><span>It is only spoken during traditional ceremonies.</span></label>
+              </div>
+              <p class="answer-feedback" id="feedback-1" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="question-card" id="question-2">
+              <legend><span class="question-number">02</span><span class="question-type">Fill in the blanks</span></legend>
+              <h3>Complete the sentence using what you learned.</h3>
+              <p class="fill-sentence">
+                The Treaty of Waitangi was signed in
+                <label class="visually-hidden" for="q2-year">Year the Treaty of Waitangi was signed</label>
+                <input class="inline-answer" id="q2-year" name="q2-year" type="text" inputmode="numeric" placeholder="year" autocomplete="off">
+                and was intended to establish a framework for
+                <label class="visually-hidden" for="q2-purpose">Purpose of the Treaty</label>
+                <input class="inline-answer inline-answer-wide" id="q2-purpose" name="q2-purpose" type="text" placeholder="purpose" autocomplete="off">
+                between Māori and Europeans.
+              </p>
+              <p class="answer-feedback" id="feedback-2" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="question-card" id="question-3">
+              <legend><span class="question-number">03</span><span class="question-type">Matching</span></legend>
+              <h3>Match each Māori cultural term with its definition.</h3>
+              <div class="match-grid">
+                <label for="q3-1"><span class="match-term">1 <span>Te Reo Māori</span></span>
+                  <select id="q3-1" name="q3-1"><option value="">Choose a definition</option><option value="A">A — A communal meeting place</option><option value="B">B — The Māori language</option><option value="C">C — An extended family</option></select>
+                </label>
+                <label for="q3-2"><span class="match-term">2 <span>Whānau</span></span>
+                  <select id="q3-2" name="q3-2"><option value="">Choose a definition</option><option value="A">A — A communal meeting place</option><option value="B">B — The Māori language</option><option value="C">C — An extended family</option></select>
+                </label>
+                <label for="q3-3"><span class="match-term">3 <span>Marae</span></span>
+                  <select id="q3-3" name="q3-3"><option value="">Choose a definition</option><option value="A">A — A communal meeting place</option><option value="B">B — The Māori language</option><option value="C">C — An extended family</option></select>
+                </label>
+              </div>
+              <p class="answer-feedback" id="feedback-3" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="question-card" id="question-4">
+              <legend><span class="question-number">04</span><span class="question-type">Select all that apply</span></legend>
+              <h3>Which consequences or developments are connected to European colonization and its aftermath?</h3>
+              <div class="option-list">
+                <label class="choice"><input type="checkbox" name="q4" value="A"><span class="choice-letter">A</span><span>Significant Māori land loss</span></label>
+                <label class="choice"><input type="checkbox" name="q4" value="B"><span class="choice-letter">B</span><span>Challenges to Māori cultural autonomy</span></label>
+                <label class="choice"><input type="checkbox" name="q4" value="C"><span class="choice-letter">C</span><span>The complete disappearance of Te Reo Māori</span></label>
+                <label class="choice"><input type="checkbox" name="q4" value="D"><span class="choice-letter">D</span><span>Continued efforts to preserve Māori traditions</span></label>
+                <label class="choice"><input type="checkbox" name="q4" value="E"><span class="choice-letter">E</span><span>The end of Māori cultural influence in New Zealand</span></label>
+              </div>
+              <p class="answer-feedback" id="feedback-4" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="question-card" id="question-5">
+              <legend><span class="question-number">05</span><span class="question-type">True or false</span></legend>
+              <h3>Decide whether each statement is true or false.</h3>
+              <div class="true-false-list">
+                <label for="q5-1"><span>Māori people originally came from Polynesia.</span><select id="q5-1" name="q5-1"><option value="">Choose</option><option value="true">True</option><option value="false">False</option></select></label>
+                <label for="q5-2"><span>Aotearoa means “land of the long white cloud”.</span><select id="q5-2" name="q5-2"><option value="">Choose</option><option value="true">True</option><option value="false">False</option></select></label>
+                <label for="q5-3"><span>The Treaty of Waitangi was signed before European colonization began.</span><select id="q5-3" name="q5-3"><option value="">Choose</option><option value="true">True</option><option value="false">False</option></select></label>
+                <label for="q5-4"><span>Māori culture influences New Zealand’s language policies, sport, and art today.</span><select id="q5-4" name="q5-4"><option value="">Choose</option><option value="true">True</option><option value="false">False</option></select></label>
+              </div>
+              <p class="answer-feedback" id="feedback-5" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="question-card" id="question-6">
+              <legend><span class="question-number">06</span><span class="question-type">Short answer</span></legend>
+              <h3>How did the Treaty of Waitangi affect Māori society, and why do Māori people continue to advocate for their rights?</h3>
+              <label class="visually-hidden" for="q6-answer">Your answer</label>
+              <textarea id="q6-answer" name="q6-answer" rows="5" placeholder="Write a few sentences in your own words…" maxlength="1200"></textarea>
+              <p class="writing-hint">Consider the Treaty’s intention, its effects on land and autonomy, and what Māori communities continue to protect.</p>
+              <p class="answer-feedback" id="feedback-6" aria-live="polite"></p>
+            </fieldset>
+
+            <div class="submit-row">
+              <button class="submit-button" type="submit">Check my answers <span aria-hidden="true">→</span></button>
+              <button class="reset-button" type="reset">Start again</button>
+            </div>
+          </form>
+
+          <section class="results" id="results" aria-live="polite" hidden>
+            <div class="results-score"><span id="score">0</span><span class="score-total">/ 12 points</span></div>
+            <div><p class="eyebrow">Your learning journey</p><h3 id="results-title">Nice work</h3><p id="results-message"></p></div>
+          </section>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>Made for learning with respect for the people and stories of Aotearoa.</p>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </main>
+  </body>
+</html>
